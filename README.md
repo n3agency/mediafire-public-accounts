@@ -7,7 +7,7 @@ Publicly accessible MediaFire accounts for shared cloud storage, file downloads,
 fxkxwd@za69.site | 0 | M7Z&z!syg=wmtDR
 
 
-"ere8qj@za69.site" |  1| !XB^pw*l6ERxJ03
+`ere8qj@za69.site` |  1| !XB^pw*l6ERxJ03
 
 
 wlxo6q@za69.site |2  | 6Cr^==@kCJxWOE3
